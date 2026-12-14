@@ -1,0 +1,49 @@
+{
+  "method": "Python standard CSV library",
+  "source": "complaints.csv",
+  "product_filter": "Money transfer, virtual currency, or money service",
+  "counts": {
+    "full_rows": 19852861,
+    "filtered_rows": 202645,
+    "timely": 199149,
+    "timely_explanation_only": 177172,
+    "fraud_timely": 49044,
+    "fraud_explanation": 43525,
+    "timely_recorded_relief": 20196,
+    "transaction_timely": 72740,
+    "transaction_explanation": 69070
+  },
+  "checks": [
+    {
+      "check": "Full dataset rows",
+      "independent_count": 19852861,
+      "pandas_count": 19852861,
+      "match": true
+    },
+    {
+      "check": "Filtered rows",
+      "independent_count": 202645,
+      "pandas_count": 202645,
+      "match": true
+    },
+    {
+      "check": "Timely complaints",
+      "independent_count": 199149,
+      "pandas_count": 199149,
+      "match": true
+    },
+    {
+      "check": "Timely explanation-only",
+      "independent_count": 177172,
+      "pandas_count": 177172,
+      "match": true
+    },
+    {
+      "check": "Timely recorded relief",
+      "independent_count": 20196,
+      "pandas_count": 20196,
+      "match": true
+    }
+  ],
+  "all_checks_passed": true
+}
