@@ -202,18 +202,62 @@ The following checks were completed on the deployed website:
 
 The combined category contains 4,753 complaints, including 4,605 timely complaints. Of these, 3,924 received explanation-only outcomes, 652 received recorded relief and 29 received other outcomes.
 
-### Remaining privacy limitations
+### Browser storage privacy improvement
+
+On 16 December 2026, commit `8b327e1` replaced persistent browser storage of simulated customer references with temporary page-only acknowledgements.
+
+- Simulated references and timestamps are displayed temporarily.
+- Complaint messages are cleared after submission.
+- References disappear when the page is reloaded.
+- Users can manually delete temporary references.
+- The prototype attempts to remove its legacy local storage key without clearing unrelated storage entries.
+- Customer-facing privacy notices explain the simulated nature of the service.
+
+### Browser storage verification
+
+The following eleven selected checks passed in the tested Chrome environment:
+
+- Updated privacy notice displayed.
+- Simulated complaint submission.
+- Temporary reference generation.
+- Timestamp generation.
+- Complaint text clearance.
+- Manual reference deletion.
+- Reference disappearance after reload.
+- Local storage inspection.
+- Session storage inspection.
+- Controlled legacy-key removal with an unrelated storage entry retained.
+- Preservation of all four headline dashboard statistics.
+
+### Additional responsive testing
+
+Ten selected checks were completed on 16 December 2026 using a Chrome-emulated mobile viewport of 360 x 800 pixels:
+
+- Responsive navigation layout.
+- Four headline statistics.
+- Fraud complaint chart display.
+- Dropdown interaction and combined privacy grouping.
+- Issue comparison display.
+- Board decision section.
+- Historical customer experiences overview.
+- Customer Voice submission and temporary reference generation.
+- Evidence Centre horizontal table scrolling.
+- Light and dark mode display.
+
+All ten selected checks produced the expected observed results. These checks supplement the earlier testing at 400 x 693 pixels.
+
+### Remaining privacy and technical limitations
 
 - Original unsuppressed aggregate counts remain accessible through historical GitHub commits.
 - Previously published aggregates and external sources may permit reconstruction.
 - Category grouping reduces current disclosure exposure but does not guarantee anonymity.
-- Browser local storage remains scoped to the website origin rather than the individual repository path.
-- Other projects hosted on the same origin may share access to that storage.
-- The reference deletion function removes the Beyond Speed reference without deleting unrelated storage entries.
-- Observed local processing and data minimisation do not constitute a comprehensive security guarantee.
+- Temporary references reduce persistent storage exposure but do not guarantee isolation from other same-origin scripts.
+- Legacy-key cleanup was verified in the tested browser only.
+- Responsive testing used emulated mobile viewports rather than physical devices.
+- Issue comparison sorting and switching back from light to dark mode were not independently verified at the additional viewport.
+- Selected visual and functional checks do not establish comprehensive accessibility compliance, universal device compatibility or production-level security.
 
-A production implementation would require stronger storage isolation, further disclosure-risk assessment, consent mechanisms, restricted reviewer access, appropriate security testing and a documented retention policy.
-
+A production implementation would require stronger security isolation, further disclosure-risk assessment, consent mechanisms, restricted reviewer access, appropriate security testing and a documented retention policy.
 
 
 ### Research limitations
