@@ -137,6 +137,19 @@
       "relief_rate_among_timely": 9.1902
     },
     {
+      "issue": "Combined issues (privacy grouping)",
+      "total": 4753,
+      "timely": 4605,
+      "not_timely": 148,
+      "unknown_timeliness": 0,
+      "timely_rate": 96.8862,
+      "timely_explanation_only": 3924,
+      "timely_recorded_relief": 652,
+      "timely_other": 29,
+      "explanation_rate_among_timely": 85.2117,
+      "relief_rate_among_timely": 14.1585
+    },
+    {
       "issue": "Unexpected or other fees",
       "total": 2927,
       "timely": 2855,
@@ -163,45 +176,6 @@
       "relief_rate_among_timely": 12.1607
     },
     {
-      "issue": "Wrong amount charged or received",
-      "total": 1923,
-      "timely": 1868,
-      "not_timely": 55,
-      "unknown_timeliness": 0,
-      "timely_rate": 97.1399,
-      "timely_explanation_only": 1538,
-      "timely_recorded_relief": 322,
-      "timely_other": 8,
-      "explanation_rate_among_timely": 82.334,
-      "relief_rate_among_timely": 17.2377
-    },
-    {
-      "issue": "Confusing or misleading advertising or marketing",
-      "total": 1237,
-      "timely": 1182,
-      "not_timely": 55,
-      "unknown_timeliness": 0,
-      "timely_rate": 95.5538,
-      "timely_explanation_only": 1032,
-      "timely_recorded_relief": 142,
-      "timely_other": 8,
-      "explanation_rate_among_timely": 87.3096,
-      "relief_rate_among_timely": 12.0135
-    },
-    {
-      "issue": "Problem adding money",
-      "total": 1126,
-      "timely": 1103,
-      "not_timely": 23,
-      "unknown_timeliness": 0,
-      "timely_rate": 97.9574,
-      "timely_explanation_only": 999,
-      "timely_recorded_relief": 99,
-      "timely_other": 5,
-      "explanation_rate_among_timely": 90.5712,
-      "relief_rate_among_timely": 8.9755
-    },
-    {
       "issue": "Lost or stolen money order",
       "total": 1052,
       "timely": 1034,
@@ -226,32 +200,14 @@
       "timely_other": 0,
       "explanation_rate_among_timely": 88.1928,
       "relief_rate_among_timely": 11.8072
-    },
-    {
-      "issue": "Overdraft, savings, or rewards features",
-      "total": 287,
-      "timely": 278,
-      "not_timely": 9,
-      "unknown_timeliness": 0,
-      "timely_rate": 96.8641,
-      "timely_explanation_only": 215,
-      "timely_recorded_relief": 57,
-      "timely_other": 6,
-      "explanation_rate_among_timely": 77.3381,
-      "relief_rate_among_timely": 20.5036
-    },
-    {
-      "issue": "Incorrect exchange rate",
-      "total": 180,
-      "timely": 174,
-      "not_timely": 6,
-      "unknown_timeliness": 0,
-      "timely_rate": 96.6667,
-      "timely_explanation_only": 140,
-      "timely_recorded_relief": 32,
-      "timely_other": 2,
-      "explanation_rate_among_timely": 80.4598,
-      "relief_rate_among_timely": 18.3908
     }
-  ]
+  ],
+  "disclosure_control": {
+    "minimum_nonzero_cell": 10,
+    "original_issue_categories": 17,
+    "grouped_issue_categories": 5,
+    "group_label": "Combined issues (privacy grouping)",
+    "method": "Combine categories with any nonzero outcome or timeliness cell below 10. Publish pooled counts and recomputed rates only; zero counts permitted.",
+    "limitation": "Previously published aggregates and external sources may permit reconstruction; not an anonymity guarantee."
+  }
 }
