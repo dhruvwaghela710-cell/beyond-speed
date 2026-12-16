@@ -178,15 +178,43 @@ Company names, complaint IDs and exact monetary amounts are omitted from the pub
 
 The simulated human-review form is intended for fictional information only.
 
-### Known privacy limitations
+### Improved privacy and disclosure controls
 
-- Dashboard-level suppression withholds issue breakdowns containing nonzero outcome counts below three.
-- The underlying public JSON and CSV analytical files retain unsuppressed aggregate counts. Consequently, dashboard suppression does not provide repository-wide disclosure protection.
-- Browser local storage is scoped to the website origin rather than the individual repository path. Other projects hosted on the same GitHub Pages origin may share access to that storage.
-- The reference deletion function removes the Beyond Speed reference rather than clearing unrelated storage entries.
+On 16 December 2026, public disclosure controls were improved through GitHub commit `2fba161`.
+
+- The minimum nonzero issue-level count threshold was increased from three to ten.
+- Five affected complaint categories were combined into a single privacy group, reducing the published categories from 17 to 13.
+- Consistent grouping was implemented across the dashboard, public JSON and CSV analytical outputs.
+- Zero counts remain permitted.
+- All 202,645 selected complaint records were retained.
+- Original headline statistics and numerical reconciliation were preserved.
+
+### Post-update verification
+
+The following checks were completed on the deployed website:
+
+- Successful loading of the updated dashboard.
+- Preservation of all four headline statistics.
+- Combined privacy group available in the interactive dropdown.
+- Correct chart updates and grouped outcome calculations.
+- Public JSON disclosure-control policy verified.
+- Public CSV grouping and visible count threshold verified.
+
+The combined category contains 4,753 complaints, including 4,605 timely complaints. Of these, 3,924 received explanation-only outcomes, 652 received recorded relief and 29 received other outcomes.
+
+### Remaining privacy limitations
+
+- Original unsuppressed aggregate counts remain accessible through historical GitHub commits.
+- Previously published aggregates and external sources may permit reconstruction.
+- Category grouping reduces current disclosure exposure but does not guarantee anonymity.
+- Browser local storage remains scoped to the website origin rather than the individual repository path.
+- Other projects hosted on the same origin may share access to that storage.
+- The reference deletion function removes the Beyond Speed reference without deleting unrelated storage entries.
 - Observed local processing and data minimisation do not constitute a comprehensive security guarantee.
 
-A production implementation would require stronger storage isolation, consistent disclosure controls, consent mechanisms, restricted reviewer access, appropriate security testing and a documented retention policy.
+A production implementation would require stronger storage isolation, further disclosure-risk assessment, consent mechanisms, restricted reviewer access, appropriate security testing and a documented retention policy.
+
+
 
 ### Research limitations
 
