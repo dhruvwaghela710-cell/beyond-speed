@@ -1,2 +1,243 @@
-# beyond-speed
-Beyond Speed: The Role of Leadership and Organisational Culture in Customer Complaint Handling at a Digital Payments Firm.
+
+# Beyond Speed
+
+## The Role of Leadership and Organisational Culture in Customer Complaint Handling at a Digital Payments Firm
+
+**Decision-making role:** Head of Customer Operations  
+**Organisational context:** A typical, unnamed US digital payments firm  
+**Project type:** Academic research and interactive decision-support prototype  
+**December 2026**
+
+## Live prototype
+
+- [Beyond Speed — Customer landing page](https://dhruvwaghela710-cell.github.io/beyond-speed/)
+- [Executive Decision Centre](https://dhruvwaghela710-cell.github.io/beyond-speed/app.html)
+
+## 1. Project purpose
+
+Beyond Speed investigates whether a strong timely-response performance measure can conceal differences in recorded complaint outcomes.
+
+The project explores how leadership priorities, organisational culture, performance measurement and access to human escalation could influence complaint-handling practices.
+
+The central principle is that a timely response is not necessarily a meaningful resolution.
+
+## 2. Dataset and methodology
+
+Source: Consumer Financial Protection Bureau (CFPB) Consumer Complaint Database.
+
+- Original dataset: 19,852,861 complaint records
+- Original variables: 15
+- Selected records: 202,645
+- Duplicate selected complaint IDs: 0
+- Analysis period: 2017–2026
+- Main dataset downloaded: 14 December 2026
+- Reporting year 2026 is incomplete
+
+Exact product filter:
+
+Money transfer, virtual currency, or money service.
+
+The analysis uses Python and pandas, with an independent verification method implemented using the Python standard CSV library.
+
+All five independent count comparisons matched.
+
+The dataset represents complaints across firms within the selected product category, not the internal performance of one individual company.
+
+## 3. Key findings
+
+| Metric | Numerator | Denominator | Result |
+|---|---:|---:|---:|
+| Timely response | 199,149 | 202,645 | 98.27% |
+| Explanation-only closure among timely complaints | 177,172 | 199,149 | 88.96% |
+| Recorded relief among timely complaints | 20,196 | 199,149 | 10.14% |
+
+The remaining 1,781 timely complaints fall into other recorded outcome categories.
+
+These findings demonstrate that timeliness alone does not describe the distribution of recorded complaint outcomes.
+
+Explanation-only closure does not necessarily indicate inadequate service. Recorded relief is not a direct measure of customer satisfaction or resolution quality.
+
+## 4. Original hunch versus evidence
+
+The initial hunch suggested that fraud and frozen-account complaints might be more likely to receive explanation-only responses.
+
+The comparative findings were:
+
+- Fraud or scam: 88.75% (43,525 of 49,044 timely complaints).
+- All other issues: 89.04% (133,647 of 150,105 timely complaints).
+
+The comparative fraud interpretation was not supported.
+
+Frozen-account complaints could not be isolated precisely because the selected Sub-issue field was empty.
+
+Management pressure, organisational culture and metric gaming remain possible explanations rather than empirically established causes.
+
+The original hunch and pre-analysis metric definitions are preserved in the repository.
+
+## 5. Leadership decision
+
+Two options are presented:
+
+### Option A — Retain timeliness alone
+
+Continue monitoring response deadlines without introducing additional outcome-quality measures.
+
+### Option B — Pilot a balanced scorecard (proposed)
+
+Retain timely-response monitoring while introducing:
+
+- Independently audited case quality.
+- Monitoring of recorded complaint outcomes.
+- Accessible human escalation.
+- Customer feedback.
+- Clearer accountability and case ownership.
+
+Recorded relief should not become a mandatory performance quota.
+
+The proposed change should be reconsidered if a pilot fails to improve independently audited resolution quality or customer access, or materially worsens timeliness without offsetting benefit.
+
+The board retains final decision authority.
+
+## 6. Historical customer experiences
+
+A separate July 2026 CFPB historical narratives archive was used to provide illustrative customer experiences.
+
+- Archive records: 672,036
+- Selected product-category records: 3,474
+- Records containing nonblank narratives: 781
+- Timely explanation-only records with narratives: 652
+
+Three purposively selected accounts illustrate:
+
+1. Repeated rejection of a fraud claim.
+2. A request for human review following account restriction.
+3. Money remaining in pending transactions.
+
+These accounts are paraphrased consumer allegations, not independently established facts.
+
+They are illustrative rather than representative. No random sampling or systematic thematic coding was conducted.
+
+The historical archive does not replace or alter the main quantitative analysis.
+
+## 7. Interactive prototype
+
+The website includes:
+
+- Executive headline indicators.
+- Interactive complaint-issue filtering.
+- Recorded outcome visualisations.
+- Annual complaint volume.
+- Issue-level comparisons.
+- Board decision alternatives.
+- Historical customer experiences.
+- Simulated human-review pathway.
+- Evidence Centre.
+- Light and dark display modes.
+- Responsive mobile layout.
+
+The customer-facing pathway is a simulation. No actual complaint is submitted and no human reviewer is notified.
+
+## 8. Testing and verification
+
+Testing conducted on the locally hosted prototype and the deployed GitHub Pages website.
+
+### Analytical verification
+
+- Five out of five independent count comparisons matched.
+- No duplicate complaint IDs within the selected records.
+- Dashboard headline figures reconciled with stored analytical results.
+
+### Customer Voice testing
+
+Six selected functional checks passed on the deployed website:
+
+- Empty-form validation.
+- Simulated human-review submission.
+- Reference and timestamp generation.
+- Browser storage data minimisation.
+- Local reference deletion.
+- Network activity inspection during submission.
+
+Chrome Developer Tools showed that the tested Beyond Speed local storage object contained only a reference ID and timestamp.
+
+No network requests were observed during the monitored simulated submission.
+
+### Mobile testing
+
+Nine selected mobile visual and interaction checks passed at an emulated 400 × 693 pixel viewport, including the dashboard overview, issue comparison, historical experiences, Customer Voice and Evidence Centre table scrolling.
+
+These checks do not establish universal device compatibility, comprehensive accessibility compliance or production-level security.
+
+## 9. Ethics, privacy and limitations
+
+The prototype uses aggregate analytical outputs and paraphrased historical consumer accounts.
+
+Raw individual complaint records and raw historical narratives are intended to remain outside the public repository.
+
+Company names, complaint IDs and exact monetary amounts are omitted from the public historical experience summaries.
+
+The simulated human-review form is intended for fictional information only.
+
+### Known privacy limitations
+
+- Dashboard-level suppression withholds issue breakdowns containing nonzero outcome counts below three.
+- The underlying public JSON and CSV analytical files retain unsuppressed aggregate counts. Consequently, dashboard suppression does not provide repository-wide disclosure protection.
+- Browser local storage is scoped to the website origin rather than the individual repository path. Other projects hosted on the same GitHub Pages origin may share access to that storage.
+- The reference deletion function removes the Beyond Speed reference rather than clearing unrelated storage entries.
+- Observed local processing and data minimisation do not constitute a comprehensive security guarantee.
+
+A production implementation would require stronger storage isolation, consistent disclosure controls, consent mechanisms, restricted reviewer access, appropriate security testing and a documented retention policy.
+
+### Research limitations
+
+- Recorded complaint outcomes are indirect indicators, not direct measures of resolution quality.
+- Published complaint counts are not population-adjusted complaint rates.
+- Complaint records are not necessarily unique individuals.
+- No individual company filter was applied.
+- The selected product category is broader than digital payments alone.
+- Historical alternative product labels were excluded.
+- The 2026 reporting year is incomplete.
+- Organisational culture and management pressure cannot be established causally from these data.
+
+## 10. Evidence and reproducibility
+
+| Evidence | Repository file |
+|---|---|
+| Original research hunch | [hunch.md](hunch.md) |
+| Pre-analysis definitions | [metric-definition.md](metric-definition.md) |
+| Dataset verification | [dataset_verification.json](analysis/dataset_verification.json) |
+| Dataset verification code | [verify_dataset.py](analysis/verify_dataset.py) |
+| Outcome analysis | [outcome_analysis.json](analysis/outcome_analysis.json) |
+| Analysis code | [analyse_outcomes.py](analysis/analyse_outcomes.py) |
+| Issue-level results | [issue_outcomes.csv](analysis/issue_outcomes.csv) |
+| Independent verification | [independent_check.json](analysis/independent_check.json) |
+| Independent verification code | [independent_check.py](analysis/independent_check.py) |
+| Insight register | [insight-register.md](analysis/insight-register.md) |
+| Claim verification register | [claim-register.md](analysis/claim-register.md) |
+| Data dictionary | [data-dictionary.md](analysis/data-dictionary.md) |
+| Historical narrative methodology | [historical-narratives-method.md](historical-narratives-method.md) |
+
+Original analytical commit: `59ec77a`
+
+Initial website deployment commit: `6fa0e67`
+
+See the data dictionary for reproducibility requirements and dataset preparation.
+
+## 11. Official data sources
+
+- [CFPB Consumer Complaint Database](https://www.consumerfinance.gov/data-research/consumer-complaints/)
+- [CFPB Historical Consumer Complaint Narratives Archive](https://www.consumerfinance.gov/foia-requests/foia-electronic-reading-room/cfpb-consumer-complaint-database-narratives-archive/)
+
+## 12. AI assistance and human accountability
+
+Generative AI assisted with project development, analytical guidance, prototype implementation, documentation and testing support.
+
+Numerical claims were checked against stored analytical outputs and independently calculated counts. Prototype behaviour was inspected through browser-based testing.
+
+AI-generated interpretations remain subject to human review. The proposed leadership decision remains a human governance responsibility.
+
+## Conclusion
+
+Beyond Speed proposes moving beyond a single speed-based performance indicator towards a more balanced approach to complaint handling, combining timeliness, independently assessed case quality, customer voice and accountable leadership.
+
+This is an academic decision-support prototype, not a live financial service or complaint-handling platform.
