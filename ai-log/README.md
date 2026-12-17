@@ -133,3 +133,29 @@ Keep the full original ChatGPT conversation as a separate source: use the browse
 ## Original session evidence still to attach
 
 Add redacted genuine session screenshots or exported excerpts here, with dates and source labels. This summary does not substitute for original sessions. Do not publish private data or a full unreviewed chat.
+
+
+## Final AI-use update — 17 December 2026
+
+### AI tool identification
+- ChatGPT was the generative AI tool used for this project, as confirmed by the student.
+
+### Privacy remediation — 16 December 2026
+- ChatGPT assisted with identifying disclosure risks in the public JSON and CSV files and implementing consistent privacy grouping.
+- The student implemented and checked the changes. Five affected categories were combined, reducing 17 categories to 13, with a minimum nonzero published count of 10.
+- Evidence: commit 2fba161.
+
+### Browser storage remediation
+- ChatGPT assisted with replacing persistent localStorage references with temporary page-only acknowledgements.
+- The student implemented the changes and tested reference generation, deletion, page reload and selective legacy-key cleanup using Chrome Developer Tools.
+- Evidence: commit 8b327e1.
+
+### Final responsive and privacy testing
+- The student performed additional mobile viewport testing at 360 x 800 pixels and documented the observed results and remaining limitations.
+- Evidence: commit d105833 and updated evidence appendix.
+- These improvements reduce privacy exposure but do not guarantee anonymity or complete security. Earlier public commits remain in repository history.
+
+### Academic integrity and responsibility
+- ChatGPT assisted with analysis, coding, troubleshooting and permitted academic drafting. The student executed checks, reviewed results and made repository commits.
+- ChatGPT also provided reflection questions and collected the student's original responses as private working notes. The final Struggle, human traces and closing audit must be independently completed by the student without AI writing, editing, translation or polishing.
+- A genuinely rejected AI suggestion must be supported by actual evidence and must not be invented.
