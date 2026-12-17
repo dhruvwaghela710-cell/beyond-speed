@@ -159,3 +159,15 @@ Add redacted genuine session screenshots or exported excerpts here, with dates a
 - ChatGPT assisted with analysis, coding, troubleshooting and permitted academic drafting. The student executed checks, reviewed results and made repository commits.
 - ChatGPT also provided reflection questions and collected the student's original responses as private working notes. The final Struggle, human traces and closing audit must be independently completed by the student without AI writing, editing, translation or polishing.
 - A genuinely rejected AI suggestion must be supported by actual evidence and must not be invented.
+
+
+
+## 17 December 2026 — Peer reference and operational pilot upgrade
+
+Tool: ChatGPT. The student requested a read-only comparison with a peer project and subsequently asked for improvements to Beyond Speed. The student explicitly questioned changing to synthetic data; the existing real CFPB dataset, original hunch and calculations were retained. No peer code or text was intentionally incorporated into the upgrade, and no edits to the peer repository were requested or made through this workflow.
+
+ChatGPT proposed a 90-day pilot and a four-area scorecard to make the existing recommendation more operational. The student approved proceeding. AI prepared an app.html revision and drafted revisions to the analysis report, board memo and decision record. The student uploaded app.html to main, corrected a local filename conflict, committed the change and supplied the deployment and browser screenshots. The new pilot is a management proposal: internal baselines, staffing, costs and numerical thresholds are not measured by the CFPB dataset. Staff needs are inferred. The board retains decision authority. Theory-to-practice connections in the upgrade are retrospective applications, not proof of the original design chronology.
+
+Verification: GitHub Pages workflow #11 showed success; desktop screenshots showed the added sections and preserved hunch comparison; selected 360 × 800 emulation screenshots showed readable stacked cards. AI assisted cropping five screenshots to remove unrelated browser storage details. No physical-device or comprehensive security/accessibility test is claimed. Post-upgrade functional regression testing remains pending at this snapshot; earlier functional passes preceded the HTML replacement.
+
+AI also drafted this README/log addition. The student must review the wording against actual actions before committing. Personal Struggle entries, human traces and the closing audit must be produced independently in accordance with the assignment restrictions; this AI log is not a substitute for them.
