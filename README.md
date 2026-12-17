@@ -313,3 +313,32 @@ AI-generated interpretations remain subject to human review. The proposed leader
 Beyond Speed proposes moving beyond a single speed-based performance indicator towards a more balanced approach to complaint handling, combining timeliness, independently assessed case quality, customer voice and accountable leadership.
 
 This is an academic decision-support prototype, not a live financial service or complaint-handling platform.
+
+
+
+## 17 December 2026 — Operational pilot upgrade
+
+The proposed board decision is a 90-day balanced complaint-handling pilot, not an observed intervention. The original CFPB dataset, pre-analysis definition and hunch remain unchanged. The comparative fraud hunch is not supported (88.75% versus 89.04% for other timely issues); frozen accounts cannot be isolated precisely. The data do not establish management pressure or customer satisfaction.
+
+- Days 1–30: Customer Operations and Quality Assurance establish internal baselines and an audit rubric; agree numerical guardrails before the trial.
+- Days 31–60: team leaders protect review time; independent reviewers assess complex or repeated disputes; staff can flag premature closure without penalty.
+- Days 61–90: Quality Assurance evaluates audited quality, customer access, case mix and workload; Finance estimates actual costs.
+- Day 90: the board decides whether to continue, revise or stop. Continue only if quality and access improve within agreed timeliness, workload and cost guardrails. No relief quotas. Before-and-after evidence alone does not establish causation.
+
+The proposed scorecard covers timeliness and outcomes, independent case quality, customer access and follow-up, and staff capacity and voice. Internal baselines, costs and numerical targets are not available in the public dataset. Staff needs are inferred, not interview findings. The Customer Voice route remains a customer simulation, not an employee reporting channel.
+
+### Evidence navigation
+
+| Evidence | Location |
+|---|---|
+| Live pages | [Landing page](https://dhruvwaghela710-cell.github.io/beyond-speed/) · [Board decision](https://dhruvwaghela710-cell.github.io/beyond-speed/app.html#decision) |
+| Original expectation and definition | [Hunch](hunch.md) · [Metric definition](metric-definition.md) |
+| Data and reproducibility | [Data dictionary](analysis/data-dictionary.md) · [Dataset verification](analysis/dataset_verification.json) · [Independent check](analysis/independent_check.json) |
+| Results and claim tests | [Stored summary](analysis/outcome_analysis.json) · [Issue CSV](analysis/issue_outcomes.csv) · [Insight register](analysis/insight-register.md) · [Claim register](analysis/claim-register.md) |
+| Customer evidence | [Historical narrative method](historical-narratives-method.md) |
+| AI and abandoned approaches | [AI log](ai-log/README.md) · [Dead ends](dead-ends/) |
+| Build history | [Commits](https://github.com/dhruvwaghela710-cell/beyond-speed/commits/main/) · [Deployments](https://github.com/dhruvwaghela710-cell/beyond-speed/actions) |
+
+### Upgrade verification
+
+On 17 December, the student uploaded the revised app.html. GitHub Pages workflow #11 on main showed success (48 seconds). Student screenshots showed the original board options and hunch comparison, the new pilot, scorecard, theory applications, stakeholder trade-offs and reversal conditions on desktop. Selected Chrome emulation screenshots at 360 × 800 showed the new cards stacking vertically and readable text; unrelated storage details are excluded from the cropped appendix evidence. This is not a physical-device, accessibility or security audit. Full post-upgrade regression checks of the headline figures, filters, temporary reference and theme switching are pending at this documentation snapshot. Earlier pre-upgrade tests remain historical evidence.
